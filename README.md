@@ -21,6 +21,13 @@ Then execute the `qri` command from anywhere
 qri "https://your.example.com/url"
 ```
 
+## Usage example
+
+`qri https://instil.co`
+
+![](./qr_instil_co.png)
+
+
 ## Development stuff…
 
 If you've cloned the repo, you can execute the script directly.
